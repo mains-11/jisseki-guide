@@ -591,3 +591,34 @@ th { background: var(--surface-2); font-weight: 700; white-space: nowrap; }
 
 /* 手順の中の「A／B」などの小見出し */
 .way { margin: 1.3rem 0 .4rem; font-weight: 700; color: var(--navy-d); border-bottom: 1px solid var(--rule); padding-bottom: .2rem; }
+
+
+/* ---------- ダウンロードカード（5 従業員一覧 などで使用） ---------- */
+.dl {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid #1f7a5a;
+  border-radius: 3px;
+  padding: 1rem 1.15rem;
+  margin: 0 0 1.4rem;
+}
+.dl__icon {
+  flex: 0 0 auto;
+  width: 2.9rem; height: 3.4rem;
+  display: grid; place-items: center;
+  background: #1f7a5a; color: #fff;
+  border-radius: 2px 10px 2px 2px;
+  font-size: .78rem; font-weight: 700; letter-spacing: .04em;
+}
+.dl__body { flex: 1 1 auto; min-width: 0; }
+.dl__name { display: block; font-weight: 700; font-size: .98rem; line-height: 1.6; word-break: break-all; }
+.dl__meta { display: block; font-size: .78rem; color: var(--ink-3); margin-top: .1rem; }
+.dl .btn { flex: 0 0 auto; white-space: nowrap; }
+.btn--dl { background: #1f7a5a; border-color: #1f7a5a; }
+.btn--dl:hover { background: #17604a; border-color: #17604a; color: #fff; }
+.btn--dl::before { content: "↓ "; }
+@media (max-width: 700px) {
+  .dl { flex-wrap: wrap; }
+  .dl .btn { width: 100%; text-align: center; }
+}
